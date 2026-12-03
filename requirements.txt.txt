@@ -1,0 +1,15 @@
+flask
+transformers
+torch
+torchvision
+torchaudio
+deep-translator
+openpyxl
+datasets
+tensorflow
+numpy
+matplotlib
+pandas
+seaborn
+moviepy
+speechrecognition
